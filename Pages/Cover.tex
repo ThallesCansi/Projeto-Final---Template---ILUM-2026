@@ -1,0 +1,53 @@
+% ---------- Capa ----------
+\newcommand{\MakeCoverPage}{%
+  \begin{titlepage}
+    \thispagestyle{empty}
+    \null
+    \begin{tikzpicture}[remember picture, overlay]
+      \node[anchor=north, align=center, text width=13.4cm] at ([yshift=-2.85cm]current page.north) {%
+        {\fontsize{14pt}{16pt}\selectfont\bfseries CENTRO NACIONAL DE PESQUISA EM ENERGIA E\\MATERIAIS | CNPEM}%
+      };
+
+      \node[anchor=north, align=center, text width=13.4cm] at ([yshift=-4.55cm]current page.north) {%
+        {\fontsize{14pt}{16pt}\selectfont\bfseries ILUM -- ESCOLA DE CIÊNCIA}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-8.20cm]current page.north) {%
+        {\fontsize{12pt}{14pt}\selectfont PROJETO FINAL}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-9.25cm]current page.north) {%
+        {\fontsize{14pt}{16pt}\selectfont\bfseries \highlightline{\TituloPortugues}}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-10.38cm]current page.north) {%
+        {\fontsize{14pt}{16pt}\selectfont\bfseries \highlightline{\TituloIngles}}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-14.45cm]current page.north) {%
+        {\fontsize{12pt}{14pt}\selectfont \tracking{\highlightline{\PesquisadoresPrincipais}}}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-15.02cm]current page.north) {%
+        {\fontsize{12pt}{14pt}\selectfont \tracking{\highlightline{\Colaboradores}}}%
+      };
+
+      \node[anchor=east, align=right] at ([xshift=-3.15cm,yshift=-19.05cm]current page.north east) {%
+        {\fontsize{12pt}{14pt}\selectfont \tracking{\highlightline{Supervisor(a): \Supervisor}}}%
+      };
+
+      \node[anchor=east, align=right] at ([xshift=-3.15cm,yshift=-19.62cm]current page.north east) {%
+        {\fontsize{12pt}{14pt}\selectfont \tracking{\highlightline{\InstituicaoSupervisor}}}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-25.20cm]current page.north) {%
+        {\fontsize{11pt}{13pt}\selectfont\tracking[10]{\AnoProjeto}}%
+      };
+
+      \node[anchor=north, align=center] at ([yshift=-25.72cm]current page.north) {%
+        {\fontsize{11pt}{13pt}\selectfont\tracking[8]{\CidadeProjeto}}%
+      };
+    \end{tikzpicture}
+    \mbox{}
+  \end{titlepage}%
+}

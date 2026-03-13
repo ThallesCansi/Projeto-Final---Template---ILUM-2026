@@ -1,0 +1,22 @@
+% ---------- Rodapé institucional ----------
+\newcommand{\FooterInstitucional}{%
+    \parbox{\textwidth}{% 
+        \fontsize{7.5pt}{8.5pt}\selectfont Ilum School of Science is supervised by Ministry of Education (MEC) and Science, Technology and Innovations (MCTI). Address: Rua Lauro Vannucci, 1020 - Fazenda Santa Cândida, Campinas - SP, 13083-100. | Phone: +55.19.3756.9100 | secretaria.ilum@ilum.cnpem.br | \underline{www.ilum.cnpem.br}% 
+        }% 
+    }
+
+% ---------- Auxiliares ----------
+\newcommand{\highlightline}[1]{%
+  \begingroup
+  \setlength{\fboxsep}{1.2pt}%
+  \colorbox{yellow}{#1}%
+  \endgroup}
+
+\newcommand{\tracking}[2][8]{%
+  {\addfontfeatures{LetterSpace=#1}#2}%
+}
+
+\newcommand{\ProjectSection}[1]{%
+  \newpage
+  \section*{#1}
+}
